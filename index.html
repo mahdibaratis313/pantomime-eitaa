@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#100d20">
+<meta name="description" content="پانتومیم؛ بازی گروهی و خانوادگی با بانک کلمات فارسی">
+<link rel="manifest" href="./manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://developer.eitaa.com/eitaa-web-app.js"></script>
+<title>پانتومیم | بازی گروهی</title>
+<style>
+:root{--bg:#0c0a16;--panel:#151225;--panel2:#1b1830;--line:#30294b;--text:#f6f2ff;--muted:#aaa2c1;--purple:#9c70ff;--blue:#4d8dff;--cyan:#49d7e8;--green:#55d6a4;--red:#ff718b;--gold:#ffc96b;--shadow:0 18px 55px #0006}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#38205e 0,transparent 38%),radial-gradient(ellipse at 5% 30%,#122b50 0,transparent 30%),var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;min-height:100vh}button,input,select{font:inherit}button{cursor:pointer;border:0;color:inherit}.app{max-width:1200px;margin:auto;min-height:100vh;display:grid;grid-template-columns:250px 1fr;gap:20px;padding:20px}.sidebar{background:#111020d9;border:1px solid var(--line);border-radius:24px;padding:18px;display:flex;flex-direction:column;gap:18px;height:calc(100vh - 40px);position:sticky;top:20px;backdrop-filter:blur(18px)}.brand{display:flex;align-items:center;gap:12px;padding:6px}.logo{width:44px;height:44px;border-radius:15px;background:linear-gradient(135deg,var(--purple),var(--blue));display:grid;place-items:center;font-size:24px;box-shadow:0 8px 24px #8455ff55}.brand b{font-size:18px}.brand small{display:block;color:var(--muted);font-size:11px}.nav{display:grid;gap:7px}.nav button{background:transparent;text-align:right;padding:12px;border-radius:13px;color:var(--muted);display:flex;gap:10px;align-items:center;transition:.2s}.nav button.active,.nav button:hover{background:linear-gradient(90deg,#4c347c55,#263b7155);color:white}.nav .ico{width:24px;text-align:center;font-size:18px}.sidebar-foot{margin-top:auto;border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:12px}.main{min-width:0;padding:4px 0 30px}.topbar{display:flex;align-items:center;justify-content:space-between;margin:4px 0 22px}.topbar h1{font-size:23px;margin:0}.topbar p{color:var(--muted);font-size:12px;margin:4px 0}.pill{border:1px solid var(--line);background:#ffffff08;border-radius:999px;padding:8px 12px;font-size:12px;color:var(--muted)}.page{display:none}.page.active{display:block;animation:fade .25s ease}@keyframes fade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}.hero{background:linear-gradient(120deg,#40266eaa,#1b3e71aa),linear-gradient(135deg,#211a35,#131326);border:1px solid #66509a;border-radius:26px;padding:28px;position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"🎭";position:absolute;left:25px;top:18px;font-size:100px;opacity:.14;transform:rotate(-12deg)}.hero h2{font-size:27px;margin:0 0 8px;max-width:650px}.hero p{color:#d6ccec;max-width:560px;line-height:2;margin:0 0 20px;font-size:13px}.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{border-radius:13px;padding:11px 17px;font-weight:700;font-size:13px;background:linear-gradient(110deg,var(--purple),var(--blue));box-shadow:0 8px 22px #7554e044}.btn.secondary{background:#ffffff0b;border:1px solid var(--line);box-shadow:none}.btn.good{background:linear-gradient(110deg,#179c78,#42c9a0)}.btn.danger{background:#7b2945}.btn:disabled{opacity:.4;cursor:not-allowed}.section-head{display:flex;justify-content:space-between;align-items:center;margin:24px 0 12px}.section-head h3{font-size:16px;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.tile,.card{background:linear-gradient(145deg,#1a172c,#121120);border:1px solid var(--line);border-radius:18px;padding:17px}.tile{cursor:pointer;transition:.2s}.tile:hover{transform:translateY(-3px);border-color:#8265c5}.tile .big{font-size:27px}.tile b{display:block;margin:9px 0 4px}.tile small{color:var(--muted);font-size:11px;line-height:1.8}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}.stat{background:#ffffff08;border:1px solid var(--line);border-radius:15px;padding:13px}.stat b{font-size:23px;display:block}.stat span{font-size:11px;color:var(--muted)}.field{display:grid;gap:7px;margin:12px 0}.field label{font-size:12px;color:var(--muted)}input,select{width:100%;background:#0e0c19;border:1px solid var(--line);border-radius:12px;color:var(--text);padding:11px;outline:none}input:focus,select:focus{border-color:var(--purple)}.row{display:flex;gap:10px;align-items:center}.row>*{flex:1}.muted{color:var(--muted);font-size:12px}.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{background:#ffffff09;border:1px solid var(--line);padding:7px 10px;border-radius:999px;font-size:11px;color:var(--muted)}.chip input{width:auto;accent-color:var(--purple)}.team-row{display:grid;grid-template-columns:1fr 90px 40px;gap:8px;margin:8px 0}.team-row button{background:#4a2036;border-radius:10px}.word-card{text-align:center;padding:35px 15px;background:radial-gradient(circle at 50% 0,#573b8d77,transparent 60%),#171329;border:1px solid #6b51a0;border-radius:24px}.word{font-size:clamp(26px,5vw,42px);font-weight:900;margin:12px}.timer{font-size:48px;font-weight:900;font-variant-numeric:tabular-nums;color:var(--gold)}.game-controls{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:18px}.scoreline{display:flex;justify-content:space-between;padding:12px;border-bottom:1px solid var(--line)}.list{display:grid;gap:8px}.list-item{display:flex;align-items:center;justify-content:space-between;background:#ffffff07;border:1px solid var(--line);padding:12px;border-radius:13px;font-size:13px}.toggle{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);gap:12px}.toggle input{width:19px;height:19px;accent-color:var(--purple)}.notice{padding:12px;border:1px solid #6e5a9b;background:#8c69db17;border-radius:13px;color:#d8cafa;font-size:12px;line-height:1.9}.hidden{display:none!important}.empty{padding:30px;text-align:center;color:var(--muted)}.footer-note{font-size:11px;color:var(--muted);line-height:1.9;margin-top:18px}.mobile-nav{display:none}
+@media(max-width:850px){.app{display:block;padding:12px}.sidebar{display:none}.main{padding-bottom:90px}.topbar h1{font-size:20px}.grid{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.mobile-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;z-index:10;bottom:0;left:0;right:0;padding:8px 6px calc(8px + env(safe-area-inset-bottom));background:#100e1cf2;backdrop-filter:blur(18px);border-top:1px solid var(--line)}.mobile-nav button{background:transparent;color:var(--muted);font-size:10px;padding:5px 0}.mobile-nav button.active{color:#c3a8ff}.mobile-nav span{display:block;font-size:19px;margin-bottom:2px}.hero{padding:22px}.hero h2{font-size:22px}.hero:after{font-size:75px;left:8px}.row{flex-wrap:wrap}.row>*{min-width:45%}}
+@media(max-width:420px){.grid{grid-template-columns:1fr 1fr;gap:8px}.tile{padding:13px}.hero p{font-size:12px}.team-row{grid-template-columns:1fr 75px 36px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="logo">🎭</div><div><b>پانتومیم</b><small>بازی دورهمی و گروهی</small></div></div>
+  <nav class="nav" id="sideNav">
+    <button class="active" data-page="home"><span class="ico">⌂</span> خانه</button>
+    <button data-page="setup"><span class="ico">🎮</span> شروع مسابقه</button>
+    <button data-page="bank"><span class="ico">📚</span> بانک کلمات</button>
+    <button data-page="custom"><span class="ico">✍️</span> کلمات اختصاصی</button>
+    <button data-page="stats"><span class="ico">🏆</span> آمار و رکوردها</button>
+    <button data-page="settings"><span class="ico">⚙️</span> تنظیمات</button>
+  </nav>
+  <div class="sidebar-foot">نسخه آزمایشی ۰.۱.۰<br>ذخیره اطلاعات روی همین دستگاه</div>
+</aside>
+<main class="main">
+  <header class="topbar"><div><h1 id="pageTitle">خانه</h1><p>یک کلمه، کلی خنده و هیجان!</p></div><span class="pill" id="eitaaStatus">حالت مرورگر</span></header>
+  <section class="page active" id="page-home">
+    <div class="hero"><h2>وقتشه نمایش شروع بشه! 🎭</h2><p>تیمت رو جمع کن، گوشی رو دست اجراکننده بده و بدون حرف زدن کاری کن بقیه کلمه رو حدس بزنن. پانتومیم برای دورهمی‌های خانوادگی و دوستانه.</p><div class="actions"><button class="btn" data-go="setup">شروع مسابقه</button><button class="btn secondary" data-go="bank">دیدن بانک کلمات</button></div></div>
+    <div class="stats"><div class="stat"><b id="statGames">۰</b><span>مسابقه انجام‌شده</span></div><div class="stat"><b id="statWords">۰</b><span>کلمه در بانک</span></div><div class="stat"><b id="statCustom">۰</b><span>کلمه اختصاصی</span></div><div class="stat"><b id="statWins">۰</b><span>بردهای ثبت‌شده</span></div></div>
+    <div class="section-head"><h3>بخش‌های برنامه</h3></div>
+    <div class="grid">
+      <div class="tile" data-go="setup"><div class="big">⚡</div><b>بازی سریع</b><small>شروع مسابقه با تنظیمات ساده</small></div>
+      <div class="tile" data-go="bank"><div class="big">📚</div><b>بانک کلمات</b><small>دسته‌بندی و درجه سختی</small></div>
+      <div class="tile" data-go="custom"><div class="big">✍️</div><b>کلمات اختصاصی</b><small>افزودن کلمه و پیشنهاد به بانک اصلی</small></div>
+      <div class="tile" data-go="stats"><div class="big">🏆</div><b>رکوردها</b><small>تاریخچه و دستاوردها</small></div>
+    </div>
+  </section>
+
+  <section class="page" id="page-setup">
+    <div class="card">
+      <h3>تنظیم مسابقه</h3>
+      <div class="row">
+        <div class="field"><label>نوع بازی</label><select id="gameMode"><option value="team">گروهی و تیمی</option><option value="duo">دونفره</option><option value="family">خانوادگی</option><option value="quick">بازی سریع</option></select></div>
+        <div class="field"><label>زمان هر نوبت</label><select id="turnSeconds"><option>30</option><option selected>60</option><option>90</option><option>120</option><option>15</option><option>45</option></select></div>
+      </div>
+      <div class="row">
+        <div class="field"><label>تعداد تیم‌ها</label><select id="teamCount"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+        <div class="field"><label>تعداد دورها</label><select id="roundCount"><option>3</option><option selected>5</option><option>10</option><option>20</option><option value="0">نامحدود</option></select></div>
+      </div>
+      <div class="field"><label>نام تیم‌ها</label><div id="teamInputs"></div></div>
+      <div class="field"><label>دسته‌های کلمات</label><div id="categoryChecks" class="chips"></div></div>
+      <div class="row">
+        <div class="field"><label>سختی</label><select id="difficulty"><option value="all">همه</option><option value="easy">آسان</option><option value="medium">متوسط</option><option value="hard">سخت</option></select></div>
+        <div class="field"><label>امتیاز پاسخ صحیح</label><select id="points"><option value="5">۵ امتیاز ثابت</option><option value="10" selected>۱۰ امتیاز ثابت</option><option value="15">۱۵ امتیاز ثابت</option></select></div>
+      </div>
+      <button class="btn" id="startGame">ساخت مسابقه و شروع</button>
+    </div>
+  </section>
+
+  <section class="page" id="page-game">
+    <div class="row" style="justify-content:space-between;margin-bottom:12px"><span class="pill" id="turnLabel">تیم اول</span><span class="pill" id="roundLabel">دور ۱</span></div>
+    <div class="word-card">
+      <div class="muted" id="wordPrompt">گوشی را به اجراکننده بده و آماده شو</div>
+      <div class="word hidden" id="currentWord">—</div>
+      <div class="timer" id="timer">۶۰</div>
+      <div class="muted" id="timerCaption">برای نمایش کلمه، اجراکننده دکمه را بزند</div>
+      <div class="game-controls">
+        <button class="btn" id="revealWord">نمایش کلمه</button>
+        <button class="btn good hidden" id="correctWord">پاسخ صحیح ✓</button>
+        <button class="btn secondary hidden" id="skipWord">رد کردن کلمه</button>
+      </div>
+    </div>
+    <div class="section-head"><h3>امتیاز تیم‌ها</h3><button class="btn secondary" id="endGame">پایان مسابقه</button></div>
+    <div class="card" id="scoreBoard"></div>
+  </section>
+
+  <section class="page" id="page-bank">
+    <div class="card">
+      <div class="row"><div class="field"><label>جست‌وجوی کلمه</label><input id="bankSearch" placeholder="مثلاً پنگوئن، خلبان..."></div><div class="field"><label>دسته</label><select id="bankCategory"><option value="all">همه دسته‌ها</option></select></div></div>
+      <div class="row"><div class="field"><label>درجه سختی</label><select id="bankDifficulty"><option value="all">همه</option><option value="easy">آسان</option><option value="medium">متوسط</option><option value="hard">سخت</option></select></div><div class="field"><label>منبع</label><select id="bankSource"><option value="all">همه کلمات</option><option value="custom">اختصاصی من</option><option value="base">بانک اصلی</option></select></div></div>
+      <div class="list" id="bankList"></div>
+    </div>
+  </section>
+
+  <section class="page" id="page-custom">
+    <div class="card">
+      <h3>افزودن کلمه اختصاصی</h3>
+      <p class="muted">کلمه‌ای که اضافه می‌کنی روی همین دستگاه ذخیره می‌شود و در مسابقه‌ها قابل استفاده است.</p>
+      <div class="field"><label>کلمه یا عبارت</label><input id="customWord" maxlength="70" placeholder="مثلاً: گربه روی دیوار"></div>
+      <div class="row"><div class="field"><label>دسته</label><select id="customCategory"></select></div><div class="field"><label>سختی</label><select id="customDifficulty"><option value="easy">آسان</option><option value="medium" selected>متوسط</option><option value="hard">سخت</option></select></div></div>
+      <button class="btn" id="addCustom">افزودن به کلمات من</button>
+      <div class="notice" style="margin-top:14px">برای پیشنهاد کلمه به بانک اصلی، دکمه «ارسال پیشنهاد به سازنده» را بزن. ایتا باز می‌شود و متن آماده را برای حساب سازنده ارسال می‌کنی. تأیید و انتشار نهایی دستی انجام می‌شود.</div>
+      <div class="section-head"><h3>کلمات من</h3><span class="muted" id="customCount">۰ کلمه</span></div>
+      <div class="list" id="customList"></div>
+    </div>
+  </section>
+
+  <section class="page" id="page-stats">
+    <div class="stats"><div class="stat"><b id="gamesCount">۰</b><span>مسابقه</span></div><div class="stat"><b id="correctCount">۰</b><span>پاسخ صحیح</span></div><div class="stat"><b id="skipCount">۰</b><span>کلمه ردشده</span></div><div class="stat"><b id="achievementCount">۰</b><span>دستاورد</span></div></div>
+    <div class="section-head"><h3>تاریخچه مسابقات</h3></div><div class="card list" id="historyList"></div>
+    <div class="section-head"><h3>دستاوردها</h3></div><div class="card list" id="achievementList"></div>
+  </section>
+
+  <section class="page" id="page-settings">
+    <div class="card">
+      <h3>تنظیمات بازی</h3>
+      <div class="toggle"><div><b>صدای بازی</b><div class="muted">صدای پایان زمان و پاسخ صحیح</div></div><input type="checkbox" id="soundSetting" checked></div>
+      <div class="toggle"><div><b>جلوگیری از تکرار کلمات اخیر</b><div class="muted">کلمات دیده‌شده در انتخاب‌های بعدی کمتر تکرار می‌شوند</div></div><input type="checkbox" id="cooldownSetting" checked></div>
+      <div class="toggle"><div><b>حالت تیره</b><div class="muted">ظاهر فعلی برنامه</div></div><input type="checkbox" id="darkSetting" checked></div>
+      <div class="section-head"><h3>پیام‌های ایتا</h3><span class="pill" id="writeStatus">مجوز بررسی نشده</span></div>
+      <div class="notice">برای دریافت پیام‌های داخل چت، باید در محیط ایتا اجازه ارسال پیام را بدهی. این پیام‌ها اعلان Push نیستند و در گفت‌وگوی خصوصی ایتا ارسال می‌شوند.</div>
+      <button class="btn" id="requestWrite">درخواست اجازه پیام‌رسانی از ایتا</button>
+      <div class="toggle"><div><b>پیام خوشامدگویی</b><div class="muted">معرفی و راهنمای شروع</div></div><input type="checkbox" data-message="welcome" checked></div>
+      <div class="toggle"><div><b>پیام راهنمای بازی</b><div class="muted">قوانین و شیوه امتیازدهی</div></div><input type="checkbox" data-message="guide" checked></div>
+      <div class="toggle"><div><b>گزارش نتیجه مسابقه</b><div class="muted">قهرمان، امتیازها و بهترین اجراکننده</div></div><input type="checkbox" data-message="result" checked></div>
+      <div class="toggle"><div><b>دستاوردها و رکوردها</b><div class="muted">اعلام موفقیت‌های تازه</div></div><input type="checkbox" data-message="achievement" checked></div>
+      <div class="toggle"><div><b>معرفی قابلیت‌های جدید</b><div class="muted">اطلاع‌رسانی نسخه‌ها و امکانات تازه</div></div><input type="checkbox" data-message="update" checked></div>
+      <div class="field"><label>نشانی Worker (پس از انتشار در Cloudflare وارد کن)</label><input id="workerUrl" placeholder="https://your-worker.your-subdomain.workers.dev"></div>
+      <button class="btn secondary" id="sendGuide">ارسال راهنمای بازی به چت من</button>
+      <div class="section-head"><h3>پشتیبان‌گیری</h3></div>
+      <div class="actions"><button class="btn secondary" id="exportData">خروجی پشتیبان</button><button class="btn secondary" id="importData">بازیابی پشتیبان</button><input type="file" id="importFile" accept="application/json" class="hidden"></div>
+      <p class="footer-note">اطلاعات بازی در حافظه همین مرورگر ذخیره می‌شود. پاک کردن داده‌های مرورگر ممکن است کلمات اختصاصی، تاریخچه و تنظیمات را حذف کند؛ پشتیبان بگیر.</p>
+    </div>
+  </section>
+</main>
+</div>
+<nav class="mobile-nav" id="mobileNav">
+  <button class="active" data-page="home"><span>⌂</span>خانه</button><button data-page="setup"><span>🎮</span>بازی</button><button data-page="bank"><span>📚</span>بانک</button><button data-page="custom"><span>✍️</span>کلمات من</button><button data-page="settings"><span>⚙️</span>تنظیمات</button>
+</nav>
+<script src="./app.js"></script>
+</body>
+</html>

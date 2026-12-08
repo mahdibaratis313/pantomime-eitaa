@@ -1,0 +1,11 @@
+{
+  "name": "پانتومیم | بازی گروهی",
+  "short_name": "پانتومیم",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c0a16",
+  "theme_color": "#100d20",
+  "icons": []
+}
